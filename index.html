@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информационные системы и технологии | СурГУ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Фоновые элементы -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">СурГУ</span>
+                <span class="logo-text">09.03.02</span>
+            </div>
+            <div class="nav-links">
+                <a href="#about">О программе</a>
+                <a href="#profiles">Профили</a>
+                <a href="#admission">Поступление</a>
+            </div>
+            <button class="menu-btn" id="menuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about">О программе</a>
+        <a href="#profiles">Профили</a>
+        <a href="#admission">Поступление</a>
+    </div>
+
+    <!-- Hero секция -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge animate-fade-in">
+                <span class="badge-dot"></span>
+                Бакалавриат 2025
+            </div>
+            <h1 class="hero-title animate-slide-up">
+                Информационные<br>
+                <span class="gradient-text">системы и технологии</span>
+            </h1>
+            <p class="hero-subtitle animate-slide-up delay-1">
+                Направление подготовки 09.03.02
+            </p>
+
+            <div class="hero-stats animate-fade-in delay-2">
+                <div class="stat-card">
+                    <div class="stat-value">187</div>
+                    <div class="stat-label">проходной балл</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">4</div>
+                    <div class="stat-label">года обучения</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">238.5к</div>
+                    <div class="stat-label">₽ в год</div>
+                </div>
+            </div>
+
+            <div class="hero-actions animate-fade-in delay-3">
+                <a href="#profiles" class="btn btn-primary">
+                    <span>Выбрать профиль</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#admission" class="btn btn-secondary">Условия приёма</a>
+            </div>
+        </div>
+
+        <div class="hero-visual animate-float">
+            <div class="code-window">
+                <div class="window-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <div class="code-content">
+                    <pre><code><span class="keyword">const</span> <span class="variable">student</span> = {
+  <span class="property">university</span>: <span class="string">"СурГУ"</span>,
+  <span class="property">direction</span>: <span class="string">"09.03.02"</span>,
+  <span class="property">skills</span>: [
+    <span class="string">"BigData"</span>,
+    <span class="string">"Security"</span>,
+    <span class="string">"DevOps"</span>
+  ],
+  <span class="property">future</span>: <span class="string">"Успех"</span>
+};</code></pre>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- О программе -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">О программе</span>
+                <h2 class="section-title">Твой путь в <span class="gradient-text">IT-индустрию</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card" data-animate>
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
+                        </svg>
+                    </div>
+                    <h3>Современная программа</h3>
+                    <p>Изучение последних технологий: Big Data, машинное обучение, облачные вычисления и информационная безопасность</p>
+                </div>
+
+                <div class="about-card" data-animate>
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 00.75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 00-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0112 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 01-.673-.38m0 0A2.18 2.18 0 013 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 013.413-.387m7.5 0V5.25A2.25 2.25 0 0013.5 3h-3a2.25 2.25 0 00-2.25 2.25v.894m7.5 0a48.667 48.667 0 00-7.5 0"/>
+                        </svg>
+                    </div>
+                    <h3>Практика в компаниях</h3>
+                    <p>Стажировки и проекты с индустриальными партнёрами: Сургутнефтегаз, Россети, Газпром</p>
+                </div>
+
+                <div class="about-card" data-animate>
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342"/>
+                        </svg>
+                    </div>
+                    <h3>Опытные преподаватели</h3>
+                    <p>Специалисты с реальным опытом в индустрии гарантируют актуальность получаемых знаний</p>
+                </div>
+
+                <div class="about-card" data-animate>
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/>
+                        </svg>
+                    </div>
+                    <h3>Трудоустройство</h3>
+                    <p>Высокие шансы на успешное трудоустройство благодаря связям с ведущими компаниями региона</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Профили -->
+    <section class="profiles" id="profiles">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Профили подготовки</span>
+                <h2 class="section-title">Выбери своё <span class="gradient-text">направление</span></h2>
+            </div>
+
+            <div class="profile-switcher">
+                <button class="profile-tab active" data-profile="1">
+                    <span class="tab-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M6.75 7.5l3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0021 18V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v12a2.25 2.25 0 002.25 2.25z"/>
+                        </svg>
+                    </span>
+                    <span>Информационные системы</span>
+                </button>
+                <button class="profile-tab" data-profile="2">
+                    <span class="tab-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/>
+                        </svg>
+                    </span>
+                    <span>Безопасность ИС</span>
+                </button>
+            </div>
+
+            <div class="profile-content">
+                <!-- Профиль 1 -->
+                <div class="profile-card active" id="profile-1">
+                    <div class="profile-header">
+                        <div class="profile-badge">Профиль 1</div>
+                        <h3>Информационные системы и технологии</h3>
+                    </div>
+                    <div class="profile-body">
+                        <p class="profile-description">
+                            Глубокое погружение в проектирование, разработку и эксплуатацию информационных систем.
+                            Освоение работы с большими данными и современными технологиями разработки.
+                        </p>
+
+                        <div class="skills-section">
+                            <h4>Что ты уже умеешь:</h4>
+                            <div class="skills-grid">
+                                <div class="skill-tag">Анализировать данные</div>
+                                <div class="skill-tag">Решать логические задачи</div>
+                                <div class="skill-tag">Понимать работу ИС</div>
+                            </div>
+                        </div>
+
+                        <div class="skills-section">
+                            <h4>Чему научишься:</h4>
+                            <div class="skills-grid">
+                                <div class="skill-tag">Разработка ПО</div>
+                                <div class="skill-tag">Базы данных</div>
+                                <div class="skill-tag">Веб-приложения</div>
+                                <div class="skill-tag">Облачные системы</div>
+                                <div class="skill-tag">AI & ML</div>
+                            </div>
+                        </div>
+
+                        <div class="career-paths">
+                            <h4>Карьерные возможности:</h4>
+                            <ul>
+                                <li>Системный аналитик</li>
+                                <li>Backend/Frontend разработчик</li>
+                                <li>Data Engineer</li>
+                                <li>DevOps инженер</li>
+                                <li>IT-архитектор</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Профиль 2 -->
+                <div class="profile-card" id="profile-2">
+                    <div class="profile-header">
+                        <div class="profile-badge security">Профиль 2</div>
+                        <h3>Безопасность информационных систем</h3>
+                    </div>
+                    <div class="profile-body">
+                        <p class="profile-description">
+                            Специализация на защите информационных систем и данных.
+                            Изучение методов противодействия киберугрозам и обеспечения безопасности инфраструктуры.
+                        </p>
+
+                        <div class="skills-section">
+                            <h4>Что ты уже умеешь:</h4>
+                            <div class="skills-grid">
+                                <div class="skill-tag security">Расшифровывать сообщения</div>
+                                <div class="skill-tag security">Находить уязвимости</div>
+                                <div class="skill-tag security">Расследовать инциденты</div>
+                            </div>
+                        </div>
+
+                        <div class="skills-section">
+                            <h4>Чему научишься:</h4>
+                            <div class="skills-grid">
+                                <div class="skill-tag security">Криптография</div>
+                                <div class="skill-tag security">Анализ киберугроз</div>
+                                <div class="skill-tag security">Пентестинг</div>
+                                <div class="skill-tag security">Компьютерная криминалистика</div>
+                            </div>
+                        </div>
+
+                        <div class="career-paths">
+                            <h4>Карьерные возможности:</h4>
+                            <ul>
+                                <li>Специалист по ИБ</li>
+                                <li>Пентестер</li>
+                                <li>SOC-аналитик</li>
+                                <li>Аудитор безопасности</li>
+                                <li>CISO</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Где работают выпускники -->
+    <section class="employers" id="employers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Карьера</span>
+                <h2 class="section-title">Где работают <span class="gradient-text">выпускники</span></h2>
+            </div>
+
+            <div class="employers-grid">
+                <div class="employer-card" data-animate>
+                    <div class="employer-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M6.75 7.5l3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0021 18V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v12a2.25 2.25 0 002.25 2.25z"/>
+                        </svg>
+                    </div>
+                    <h3>IT-компании</h3>
+                    <p>Разработка ПО, системная интеграция, веб-сервисы</p>
+                </div>
+
+                <div class="employer-card" data-animate>
+                    <div class="employer-icon bank">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z"/>
+                        </svg>
+                    </div>
+                    <h3>Банки и финтех</h3>
+                    <p>Финансовые технологии, платёжные системы</p>
+                </div>
+
+                <div class="employer-card" data-animate>
+                    <div class="employer-icon security">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/>
+                        </svg>
+                    </div>
+                    <h3>Кибербезопасность</h3>
+                    <p>Защита данных, аудит безопасности, SOC</p>
+                </div>
+
+                <div class="employer-card" data-animate>
+                    <div class="employer-icon startup">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.448 14.9 14.9 0 01.06-.312m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.493 4.493 0 004.306-1.758M16.5 9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/>
+                        </svg>
+                    </div>
+                    <h3>Стартапы</h3>
+                    <p>Инновационные проекты, собственный бизнес</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Условия приёма -->
+    <section class="admission" id="admission">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Поступление 2025</span>
+                <h2 class="section-title">Количество <span class="gradient-text">мест</span></h2>
+            </div>
+
+            <div class="admission-grid">
+                <!-- Бюджет -->
+                <div class="admission-card budget" data-animate>
+                    <div class="admission-header">
+                        <div class="admission-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Бюджетные места</h3>
+                            <span class="admission-subtitle">Очная форма</span>
+                        </div>
+                        <div class="total-badge">45</div>
+                    </div>
+                    <div class="admission-body">
+                        <div class="quota-list">
+                            <div class="quota-item">
+                                <span class="quota-label">Общие места</span>
+                                <span class="quota-value">42</span>
+                            </div>
+                            <div class="quota-item">
+                                <span class="quota-label">Особая квота</span>
+                                <span class="quota-value">1</span>
+                            </div>
+                            <div class="quota-item">
+                                <span class="quota-label">Отдельная квота</span>
+                                <span class="quota-value">2</span>
+                            </div>
+                            <div class="quota-item">
+                                <span class="quota-label">Целевая квота</span>
+                                <span class="quota-value">0</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="admission-footer">
+                        <div class="score-badge">
+                            <span>от</span>
+                            <strong>187</strong>
+                            <span>баллов</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Внебюджет -->
+                <div class="admission-card paid" data-animate>
+                    <div class="admission-header">
+                        <div class="admission-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Платное обучение</h3>
+                            <span class="admission-subtitle">Очная форма</span>
+                        </div>
+                        <div class="total-badge paid">15</div>
+                    </div>
+                    <div class="admission-body">
+                        <div class="quota-list">
+                            <div class="quota-item">
+                                <span class="quota-label">На базе высшего образования</span>
+                                <span class="quota-value">5</span>
+                            </div>
+                            <div class="quota-item">
+                                <span class="quota-label">На базе среднего общего</span>
+                                <span class="quota-value">5</span>
+                            </div>
+                            <div class="quota-item">
+                                <span class="quota-label">На базе СПО</span>
+                                <span class="quota-value">5</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="admission-footer">
+                        <div class="price-badge">
+                            <strong>238 500 ₽</strong>
+                            <span>/ год</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="cta-section" data-animate>
+                <div class="cta-content">
+                    <h3>Готов начать свой путь в IT?</h3>
+                    <p>Подай заявку на поступление в СурГУ и стань частью будущего технологий</p>
+                </div>
+                <a href="https://www.surgu.ru" target="_blank" class="btn btn-primary btn-large">
+                    <span>Перейти на сайт СурГУ</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <span class="logo-icon">СурГУ</span>
+                    </div>
+                    <p>Сургутский государственный университет</p>
+                    <p class="footer-address">628412, Ханты-Мансийский автономный округ - Югра, г. Сургут, пр. Ленина, 1</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Навигация</h4>
+                    <a href="#about">О программе</a>
+                    <a href="#profiles">Профили</a>
+                    <a href="#admission">Поступление</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 СурГУ. Направление 09.03.02</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
